@@ -1,0 +1,104 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Sourav Paul | Portfolio</title>
+
+<style>
+body {
+    margin: 0;
+    font-family: Arial, sans-serif;
+    background: linear-gradient(to right, #1f4037, #99f2c8);
+    color: white;
+    text-align: center;
+}
+
+header {
+    padding: 40px;
+}
+
+h1 {
+    font-size: 40px;
+}
+
+.section {
+    background: rgba(0,0,0,0.6);
+    margin: 20px;
+    padding: 20px;
+    border-radius: 15px;
+}
+
+button {
+    padding: 10px 20px;
+    background: yellow;
+    border: none;
+    border-radius: 8px;
+    cursor: pointer;
+    font-weight: bold;
+}
+
+footer {
+    margin-top: 20px;
+    padding: 10px;
+}
+</style>
+</head>
+
+<body>
+
+<header>
+    <h1>SOURAV PAUL</h1>
+    <p>📞 8697456107 | ✉ souravpaul5548@gmail.com</p>
+    <button onclick="speak()">▶ Play Audio Introduction</button>
+</header>
+
+<div class="section">
+    <h2>🎯 Career Objective</h2>
+    <p>To work in an organisation that gives me the opportunity to grow, learn and gain experience by utilizing my training.</p>
+</div>
+
+<div class="section">
+    <h2>🎓 Educational Qualification</h2>
+    <p><strong>Higher Secondary (2020)</strong><br>
+    Tiljala High School</p>
+</div>
+
+<div class="section">
+    <h2>💻 Computer Skills</h2>
+    <p>MS Word<br>MS Excel<br>Tally<br>GST</p>
+</div>
+
+<div class="section">
+    <h2>💪 Personal Strengths</h2>
+    <p>Positive Attitude<br>Work Under Pressure<br>Teamwork</p>
+</div>
+
+<div class="section">
+    <h2>🌍 Personal Details</h2>
+    <p>
+    Date of Birth: 21/08/2002<br>
+    Father’s Name: Pradip Paul<br>
+    Address: 12/1A/106 Chowbaga Road, Bidhan Nagar, Kolkata - 700039<br>
+    Nationality: Indian<br>
+    Languages: English, Bengali, Hindi<br>
+    Marital Status: Single
+    </p>
+</div>
+
+<footer>
+    <p>© 2026 Sourav Paul | Kolkata</p>
+</footer>
+
+<script>
+function speak() {
+    var speech = new SpeechSynthesisUtterance();
+    speech.text = "Hello, my name is Sourav Paul. I completed Higher Secondary in 2020 from Tiljala High School. I have computer skills in MS Word, MS Excel, Tally and GST. I am a fresher with positive attitude and teamwork ability. Thank you for visiting my portfolio.";
+    speech.lang = "en-IN";
+    window.speechSynthesis.speak(speech);
+}
+</script>
+
+</body>
+</html>
+
